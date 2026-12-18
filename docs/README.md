@@ -28,3 +28,7 @@
 ## แพ็กเกจอื่นๆ
 
 - [แพ็กเกจ Termux อื่นๆ](packages/index.md)
+
+## วิกิทางการของ Termux
+
+- [Termux Wiki](https://wiki.termux.com/wiki/Main_Page) เอกสารทางการของ Termux
