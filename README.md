@@ -32,3 +32,8 @@
 - [Python](docs/python/index.md)
 - [GitHub CLI (`gh`)](docs/gh/index.md)
 - [chmod](docs/chmod/index.md)
+
+### แพ็กเกจอื่นๆ
+
+- [แพ็กเกจ Termux อื่นๆ](docs/packages/index.md)
+

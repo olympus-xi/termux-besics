@@ -21,3 +21,8 @@
 - [Python](python/index.md)
 - [GitHub CLI (`gh`)](gh/index.md)
 - [chmod](chmod/index.md)
+
+## แพ็กเกจอื่นๆ
+
+- [แพ็กเกจ Termux อื่นๆ](packages/index.md)
+
