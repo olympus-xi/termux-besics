@@ -11,3 +11,7 @@ Git ใช้บันทึกประวัติการแก้ไขไ�
 5. [จัดการรีโพระยะไกล](managing-remote-repositories.md)
 6. [ไม่ให้ Git ติดตามบางไฟล์](ignoring-files.md)
 7. [สรุปคำสั่ง Git](git-cheatsheet.md)
+
+ต่อจากพื้นฐาน
+
+- [Git แบบเจาะลึก](deep-dive.md)
