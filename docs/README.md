@@ -2,6 +2,13 @@
 
 เอกสารในรีโพนี้
 
+## พื้นฐาน Termux
+
+- [พื้นฐาน Termux](termux/index.md)
+  - [termux-101](termux/termux-101.md)
+  - [termux-102](termux/termux-102.md)
+  - [termux-103](termux/termux-103.md)
+
 ## พื้นฐาน Git
 
 - [Git basics](git-basics/index.md)

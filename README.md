@@ -6,6 +6,13 @@
 
 - [docs/](docs/README.md) หน้าแรกของเอกสาร
 
+### พื้นฐาน Termux
+
+- [พื้นฐาน Termux](docs/termux/index.md)
+  - [termux-101](docs/termux/termux-101.md)
+  - [termux-102](docs/termux/termux-102.md)
+  - [termux-103](docs/termux/termux-103.md)
+
 ### Git basics
 
 - [Git basics](docs/git-basics/index.md)
