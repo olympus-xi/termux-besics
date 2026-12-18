@@ -37,13 +37,13 @@ gh auth logout
 ```bash
 gh repo list
 gh repo view ชื่อบัญชี/ชื่อรีโพ
-gh repo view olympus-xi/Git-Basics
+gh repo view olympus-xi/termux-besics
 ```
 
 เปิดหน้ารีโพในเบราว์เซอร์
 
 ```bash
-gh repo view olympus-xi/Git-Basics --web
+gh repo view olympus-xi/termux-besics --web
 ```
 
 ## สร้างรีโพ
@@ -51,7 +51,7 @@ gh repo view olympus-xi/Git-Basics --web
 สร้างรีโพว่าง
 
 ```bash
-gh repo create Git-Basics --public
+gh repo create termux-besics --public
 ```
 
 สร้างจากโฟลเดอร์ที่มี commit แล้ว และ push ขึ้นไป
@@ -60,7 +60,7 @@ gh repo create Git-Basics --public
 gh repo create ชื่อรีโพ --public --source=. --remote=origin --push
 ```
 
-ชื่อรีโพบน GitHub ใช้ช่องว่างไม่ได้ ถ้าต้องการชื่อแบบ Git Basics ให้ใช้ `Git-Basics`
+ชื่อรีโพบน GitHub ใช้ช่องว่างไม่ได้ ถ้าต้องการชื่อแบบมีช่องว่าง ให้ใช้ขีดกลางแทน เช่น `termux-besics`
 
 ## clone
 
@@ -105,5 +105,5 @@ gh pr --help
 ## แบบฝึก
 
 1. `gh auth status` เพื่อดูว่าล็อกอินบัญชีไหน
-2. `gh repo view olympus-xi/Git-Basics`
-3. `gh repo list` แล้วหารีโพ Git-Basics
+2. `gh repo view olympus-xi/termux-besics`
+3. `gh repo list` แล้วหารีโพ termux-besics
